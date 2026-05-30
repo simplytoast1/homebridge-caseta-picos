@@ -1,3 +1,19 @@
+## 3.1.5 (2026-05-30)
+
+
+### Bug Fixes
+
+* cached accessory loss on Skipped, listener leak, inventory retry ([#227](https://github.com/homebridge-plugins/homebridge-lutron/issues/227)) ([4856be2](https://github.com/homebridge-plugins/homebridge-lutron/commit/4856be2accc95aec4a1cf778b4bef1610540ee0e))
+* This accessory will not be registered. ([fb3c249](https://github.com/homebridge-plugins/homebridge-lutron/commit/fb3c2492cdcb30b2abe58aa9368be7e410d396c2))
+* This accessory will not be registered. ([#225](https://github.com/homebridge-plugins/homebridge-lutron/issues/225)) ([ff7cadf](https://github.com/homebridge-plugins/homebridge-lutron/commit/ff7cadfe493d38933740398a4a6f4faf6ad0b6f3))
+
+
+### Features
+
+* configurable log verbosity (logLevel + buttonPressLogging) ([#228](https://github.com/homebridge-plugins/homebridge-lutron/issues/228)) ([40b1fd9](https://github.com/homebridge-plugins/homebridge-lutron/commit/40b1fd9116c2b8b4877d70001ddac4f6c3f7ee5c))
+
+
+
 ## [3.1.3](https://github.com/homebridge-plugins/homebridge-lutron/releases/tag/v3.1.3) (2026-05-04)
 
 ### Bug Fixes
